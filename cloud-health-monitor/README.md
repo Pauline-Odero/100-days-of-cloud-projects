@@ -5,7 +5,7 @@ A Python script that checks microservice health, validates API payloads, and par
 ### Progress Checklist
 -[x] **Brick 1:**Service status checker (flags non-200 responses)
 -[x] **Brick 2:**Safe payload key validation
--[ ] **Brick 3:**Server error log parser
+-[x] **Brick 3:**Server error log parser
 -[ ] **Brick 4:**Disk and network health check
 
 ## How to Run

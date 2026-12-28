@@ -4,3 +4,4 @@
 2026-12-28 08:01:22 ERROR /api/v1/payments 500
 2026-12-28 08:01:25 WARN /api/v1/sms 429
 2026-12-28 08:01:30 ERROR /api/v1/payments 503
+2026-12-28 08:01:35 ERROR /api/v1/auth 500

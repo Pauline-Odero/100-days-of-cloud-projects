@@ -1,3 +1,7 @@
+import shutil
+import urllib.request
+
+
 services = [
     {"name": "mpesa-auth", "status": 200},
     {"name": "sms-gw", "status": 503},
@@ -21,4 +25,14 @@ with open("server.log", "r") as file:
             error_counts[endpoint] = error_counts.get(endpoint, 0) + 1
 
 print("Log Errors:", error_counts)
+
+total, used, free = shutil.disk_usage("/")
+disk_percent = round((used / total) * 100, 1)
+print("Disk Used:", disk_percent, "%")
+
+try:
+    response =urllib.request.urlopen("https://httpbin.org", timeout=3)
+    print("Network Status:", response.getcode())
+except Exception as error:
+    print("Network Error:", error)
   
